@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Botanical Heritage | DR. HAIR GROWTH</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e5e2dc",
+                    "on-secondary-fixed-variant": "#633f00",
+                    "on-background": "#1c1c18",
+                    "inverse-on-surface": "#f3f0ea",
+                    "primary-container": "#2d4b37",
+                    "tertiary-fixed": "#ffdbc9",
+                    "outline-variant": "#c2c8c0",
+                    "primary-fixed-dim": "#adcfb4",
+                    "surface-bright": "#fcf9f3",
+                    "on-tertiary-fixed": "#321200",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f6f3ed",
+                    "surface-container": "#f0eee8",
+                    "on-surface": "#1c1c18",
+                    "tertiary-fixed-dim": "#ffb68c",
+                    "tertiary": "#4f2100",
+                    "surface-dim": "#dcdad4",
+                    "primary": "#163422",
+                    "secondary": "#7f5614",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#f4bd71",
+                    "on-secondary-fixed": "#291800",
+                    "on-secondary-container": "#78500c",
+                    "surface-variant": "#e5e2dc",
+                    "on-primary-fixed": "#022110",
+                    "on-tertiary-fixed-variant": "#753401",
+                    "secondary-container": "#fdc579",
+                    "outline": "#727972",
+                    "inverse-primary": "#adcfb4",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#ffddb4",
+                    "on-primary-fixed-variant": "#2f4d39",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#723200",
+                    "surface-container-high": "#ebe8e2",
+                    "on-surface-variant": "#424843",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#31312d",
+                    "on-tertiary-container": "#f89c63",
+                    "background": "#fcf9f3",
+                    "surface-tint": "#466550",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed": "#c8ebd0",
+                    "surface": "#fcf9f3",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#99baa1",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Libre Caslon Text"],
+                    "headline-lg-mobile": ["Libre Caslon Text"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "body-md": ["Manrope"],
+                    "label-sm": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f3;
+            color: #1c1c18;
+            font-family: 'Manrope', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 219, 201, 0.3);
+        }
+        .image-zoom-container:hover img {
+            transform: scale(1.05);
+        }
+        .btn-scale:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body class="bg-surface selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-surface-dim/80 border-b border-outline-variant/30 dark:border-outline/20">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-lg tracking-tighter text-primary dark:text-primary-fixed-dim" href="/">DR. HAIR GROWTH</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">Shop</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">The Secret</a>
+<a class="font-label-sm text-label-sm text-primary dark:text-primary-fixed-dim border-b-2 border-secondary font-bold pb-1" href="#">Heritage</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">Testimonials</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">Sustainability</a>
+</nav>
+<div class="flex items-center space-x-6">
+<div class="flex space-x-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-secondary transition-all duration-300" data-icon="shopping_bag">shopping_bag</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-secondary transition-all duration-300" data-icon="person">person</span>
+</div>
+<button class="hidden lg:block bg-primary text-on-primary px-6 py-2 font-label-sm text-label-sm btn-scale transition-all">Shop Now</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Dr Hair Growth product display" class="w-full h-full object-cover opacity-90 scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFWThow-Aw_sN6b3A7fl1N5-zrwZQSTZ7Nm-imDnW_hE9oEBYwQMsfylnUSr-WT5sH4BO-RIza7QJMGtDFP2r1rXzkpnGJIRoD97ilxZthGolmk4EmnCmeH6low9vsIpuJPaXhClHzgL4dp7r1DwSpGROBELgC1nJQT0sbNk9bYposB-Aj-am3CpbFkemyWxKspjCxhsA4ivu4izL_MlqxkWUgPKdAGQZ5KcpP1vrbz10IKVPlaViX_y09eGg_hIymp-QWnWCbEQHe"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl reveal">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-[0.2em] mb-4 block">Our Botanical Legacy</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6 leading-tight">The Heritage of Ancient Apothecary</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 max-w-lg">
+                        Deep within the annals of Ayurvedic wisdom lies the secret to enduring vitality. We have unearthed the most potent botanicals—Hibiscus, Amla, and Bhringraj—to create a formula that defies time.
+                    </p>
+<div class="flex space-x-4">
+<button class="bg-primary text-on-primary px-8 py-4 font-label-sm text-label-sm tracking-widest uppercase btn-scale">Explore The Formula</button>
+</div>
+</div>
+</div>
+</section>
+<!-- The Harvest (Ingredients Bento) -->
+<section class="py-24 px-margin-desktop max-w-container-max mx-auto bg-surface-container-low">
+<div class="text-center mb-16 reveal">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Harvest</h2>
+<div class="h-1 w-24 bg-secondary mx-auto"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-6 max-w-xl mx-auto">Sourced at peak potency from organic biodynamic farms, our ingredients represent the pinnacle of botanical excellence.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Hibiscus Card -->
+<div class="md:col-span-8 group overflow-hidden bg-white border border-outline-variant/30 reveal">
+<div class="flex flex-col md:flex-row h-full">
+<div class="md:w-1/2 overflow-hidden image-zoom-container">
+<img class="w-full h-full object-cover transition-transform duration-700" data-alt="Close-up macro photography of a vibrant white hibiscus flower with delicate yellow stamen, captured in soft morning sunlight with botanical shadows on a warm sandstone background. Premium botanical style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0zhBUrziKIqsfAzeYlJQhnYKHtVmTK1ShD6wUOb8qJZVvN-pLkD4iIoZBafzytBUQCoWlImlgj1lK7TSevW_jKFn9R5g485YHWLYYYvu01DpMW0K93onQ9rZUWsoUsXy3myMOMKotWToIk6oi0HBvYOKM6wbVtqOMsmpYgLQi5rukHh_U9lQNGa7rCNYg8kw5TkXirb8YLiVCAsjcoip8wEORNegfhrGoIeDFg1dx7O2Wfei8s1HOdacZp3daTuTeM3XtCvVJMU-Q"/>
+</div>
+<div class="md:w-1/2 p-12 flex flex-col justify-center">
+<h3 class="font-headline-lg text-headline-lg text-primary mb-4">The Crimson Hibiscus</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 italic">Hibiscus Rosa-Sinensis</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Rich in amino acids and Vitamin C, it stimulates hair follicles to ensure lush, thick growth while smoothing the cuticle for a mirror-like shine.</p>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest">STRENGTH &amp; LUSTER</span>
+</div>
+</div>
+</div>
+<!-- Amla Card -->
+<div class="md:col-span-4 group bg-surface border border-outline-variant/30 p-12 flex flex-col reveal" style="transition-delay: 100ms;">
+<div class="mb-8 w-full aspect-square overflow-hidden image-zoom-container">
+<img class="w-full h-full object-cover transition-transform duration-700" data-alt="Artistic arrangement of green Amla fruits (Indian Gooseberries) on a textured marble surface. The lighting is high-key with soft dapple-leaf shadows. Sophisticated, clean, clinical botanical aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7s7-tLhgWqpSWoUgujlOXjPWftMD7h11qeRzqT7jXB_xE1padyzl5tYn5NGCc4h_vxc7vllIbwbFEnjSicWVGBcYfp3rO4jx84Wk_rwKV0Ff0bLCvj8Ootj8Wn0vCcruDaw18KEyIJPEUVCVFUlOPTYmKSFuJNMW0K69tLpbksNr8FnhkdxYmiToaIks7cRSB7Xf_cbssfmt_VFrdy3Rg2v0d_7Ph6Pc0WVMqY_5OPvb87zlo9fonhPUuoqhMgCW-vE8biPV0HHX6"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-4">Amla Berry</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">The 'Indian Gooseberry' is nature's most potent antioxidant, preventing premature graying and fortifying the scalp's health.</p>
+<span class="mt-auto font-label-sm text-label-sm text-secondary tracking-widest">SCALP VITALITY</span>
+</div>
+<!-- The Carrier Oils -->
+<div class="md:col-span-4 bg-primary text-on-primary p-12 flex flex-col justify-center reveal" style="transition-delay: 200ms;">
+<span class="material-symbols-outlined text-4xl mb-6" data-icon="opacity">opacity</span>
+<h3 class="font-headline-lg text-headline-lg mb-6">Cold-Pressed Wisdom</h3>
+<p class="font-body-md text-body-md opacity-80 mb-8">Our base oils are never heated, preserving the delicate molecular structure of the botanical lipids for maximum absorption.</p>
+<ul class="space-y-4 font-label-sm text-label-sm uppercase tracking-widest">
+<li class="flex items-center"><span class="material-symbols-outlined text-sm mr-3" data-icon="check">check</span> Golden Jojoba</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-sm mr-3" data-icon="check">check</span> Moroccan Argan</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-sm mr-3" data-icon="check">check</span> Sweet Almond</li>
+</ul>
+</div>
+<div class="md:col-span-8 h-[400px] relative overflow-hidden reveal" style="transition-delay: 300ms;">
+<img class="w-full h-full object-cover" data-alt="A luxurious high-end laboratory interior with vintage apothecary jars and modern glass distillation equipment. Soft golden hour light filters through windows, illuminating botanical herbs on a marble countertop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvx7_b2rH1Mo7UwZopeAI69Wd8MOJzPy6jqIOVP2YcCeyeL8LrlhZeVVzRZ7Z7KP9kcLmg_rBcLpnIKiV7h3gjEyf94aCuNkCdfOwH6ZnzdVE3S_SRNaKCz_2Pq5GhoFsJGK0X1jSSfWxtdqLItwautiwMvob5_WypPBerC870MQozIRNT3-Je8NoQzzcY5r7YVZ9RBQXiaELYnBa4MTzLHF8vd5sjL9-HWydvBdzHVl8XzzUtM1i64-W1lxqmh8TimaSt33H3FWWT"/>
+<div class="absolute inset-0 bg-primary/20 backdrop-grayscale-[0.5]"></div>
+<div class="absolute bottom-12 left-12 right-12 glass-panel p-8">
+<h4 class="font-headline-lg text-headline-lg text-primary mb-2">Sustainable Sourcing</h4>
+<p class="font-body-md text-body-md text-primary/80">Every leaf and berry is picked with respect for the land's natural cycles.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The Extraction (Process Section) -->
+<section class="py-32 bg-white relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low/50 -skew-x-12 translate-x-24"></div>
+<div class="px-margin-desktop max-w-container-max mx-auto flex flex-col lg:flex-row items-center gap-24 relative z-10">
+<div class="lg:w-1/2 reveal">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">The Extraction</h2>
+<div class="space-y-12">
+<div class="flex gap-8 group">
+<div class="shrink-0 w-16 h-16 rounded-full border border-secondary flex items-center justify-center font-display-lg text-secondary group-hover:bg-secondary group-hover:text-white transition-all duration-500">01</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-primary mb-2 text-2xl">Maceration</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Herbs are steeped in warm oil for 21 days, allowing the solar energy to naturally draw out the botanical actives without damaging sensitive enzymes.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<div class="shrink-0 w-16 h-16 rounded-full border border-secondary flex items-center justify-center font-display-lg text-secondary group-hover:bg-secondary group-hover:text-white transition-all duration-500">02</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-primary mb-2 text-2xl">Centrifugal Purety</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We utilize medical-grade filtration to ensure a crystal-clear finish while maintaining the full-spectrum benefits of the whole plant.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<div class="shrink-0 w-16 h-16 rounded-full border border-secondary flex items-center justify-center font-display-lg text-secondary group-hover:bg-secondary group-hover:text-white transition-all duration-500">03</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-primary mb-2 text-2xl">Vibrational Potency</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">The final formula is rested in darkness, protected in miron violet glass to maintain its bio-energetic frequency until it reaches your door.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 grid grid-cols-2 gap-8 reveal" style="transition-delay: 200ms;">
+<div class="pt-16">
+<img class="w-full aspect-[3/4] object-cover border border-outline-variant/20 shadow-xl" data-alt="Close up of a golden oil drop falling into a clear pool of oil, creating elegant ripples. The color palette is warm ambers and rich golds. Luxurious, clinical, professional high-end product photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYW4RwfCR3w_p827yIV2IDfSWJLakl_-D25UryQihMbK3CdC1u-Ohc1PIPfrrBnTInMD_g8Z_HSvCWuR0yjJhmAd3RwJoxwem5lymHEaXOtp0lK8A6YFWZJ-JJXC9sUIvdfQKihMAFMP0gPprXn4MVt9KRtGjeAMDLvDlp-A_c62V428M8QNAi70FDt7MWeAqWgfV-V22uSMPLTY8fVu6snFWBw8DKxYJTkA0ZFwUXlF3iH4Fu1nAazItyeVjmMrHr3XZ4tG4Ejc7P"/>
+</div>
+<div>
+<img class="w-full aspect-[3/4] object-cover border border-outline-variant/20 shadow-xl" data-alt="A collection of antique bronze mortar and pestle tools next to bundles of dried Ayurvedic herbs like hibiscus and amla. The scene is lit by warm afternoon sun with long, dramatic shadows. Royal apothecary vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-0OMYePBK8-n9ni7p_5GlGhgkkA7LTQS6V-oPbZfGUTjX1DYb4S1q7fjXIEA7iPtk39g2IUaQ8KAxo84Md5yvK7axus4sntd6OzKCivAONxUbv5mz1Kqdw3IcGFYrR6LX13cC2WRPty8kscLDVnFlJWQFZC7xUlz5nE8_43P2oMnwcCM3N5KST4o_a5rFFDJOxKlrt_B9O_akdOYyWEqTBt28wuyGfnMpeZqm5kReCufHbp0-ZDu1rzr6cbKeb_bpHuS8XO6y1E7a"/>
+</div>
+</div>
+</div>
+</section>
+<!-- The Formula (Final CTA) -->
+<section class="py-24 bg-surface-container-highest">
+<div class="px-margin-desktop max-w-container-max mx-auto text-center reveal">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-4 block">The Result of Science &amp; Nature</span>
+<h2 class="font-display-lg text-display-lg text-primary mb-8">Experience The Perfection</h2>
+<div class="flex flex-wrap justify-center gap-12 mb-16">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="eco">eco</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">100% ORGANIC</p>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="biotech">biotech</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">CLINICALLY PROVEN</p>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="cruelty_free">cruelty_free</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">CRUELTY FREE</p>
+</div>
+</div>
+<div class="inline-block relative group">
+<div class="absolute -inset-4 bg-secondary/10 rounded-full blur-2xl group-hover:bg-secondary/20 transition-all duration-500"></div>
+<button class="relative bg-primary text-on-primary px-12 py-5 font-headline-lg text-lg tracking-widest btn-scale transition-all">
+                        ACQUIRE THE ELIXIR
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 bg-surface-container-highest dark:bg-surface-container border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<h5 class="font-display-lg text-headline-lg-mobile text-primary dark:text-on-primary-container mb-6">DR. HAIR GROWTH</h5>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">Restoring the crown's glory through the perfect synthesis of botanical wisdom and clinical purity.</p>
+</div>
+<div class="flex flex-col space-y-4">
+<h6 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Explore</h6>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Shop Collection</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Our Science</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h6 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Support</h6>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Shipping &amp; Returns</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Contact Apothecary</a>
+</div>
+<div class="flex flex-col space-y-6">
+<h6 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">The Apothecary Journal</h6>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Join our inner circle for exclusive rituals and product drops.</p>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-primary py-2 focus:ring-0 focus:border-secondary transition-all outline-none font-body-md text-body-md" placeholder="Your Email" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-primary hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-outline-variant/30 px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<span>© 2024 Dr. Hair Growth Oil. Botanical Wisdom, Clinically Perfected.</span>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a class="hover:text-secondary transition-colors" href="#">Instagram</a>
+<a class="hover:text-secondary transition-colors" href="#">Pinterest</a>
+<a class="hover:text-secondary transition-colors" href="#">YouTube</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple reveal animation on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Smooth header hide/show on scroll
+        let lastScroll = 0;
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll <= 0) {
+                header.classList.remove('shadow-sm');
+                return;
+            }
+            if (currentScroll > lastScroll && currentScroll > 80) {
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                header.style.transform = 'translateY(0)';
+                header.classList.add('shadow-sm');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>
